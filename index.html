@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigate</title>
+    <!-- Tailwind CSS CDN for easy styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'mc-red': '#E41F28',
+              'mc-yellow': '#FFC72C',
+              'bk-orange': '#FF7A00', // The color for the Burger King highlight
+            },
+            fontFamily: {
+              inter: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+      
+      body {
+          font-family: 'Inter', sans-serif;
+      }
+
+      /* Animation for the Burger King highlight effect */
+      @keyframes highlight {
+          0% { box-shadow: 0 0 0px rgba(255, 122, 0, 0.4); transform: scale(1); }
+          50% { box-shadow: 0 0 15px rgba(255, 122, 0, 0.8); transform: scale(1.05); }
+          100% { box-shadow: 0 0 0px rgba(255, 122, 0, 0.4); transform: scale(1); }
+      }
+
+      /* Animation for the example box */
+      @keyframes pulse-shadow {
+          0% { box-shadow: 0 0 0 rgba(255, 122, 0, 0.7); }
+          70% { box-shadow: 0 0 10px 10px rgba(255, 122, 0, 0); }
+          100% { box-shadow: 0 0 0 rgba(255, 122, 0, 0); }
+      }
+
+      .animated-box {
+          animation: pulse-shadow 2s infinite;
+      }
+
+      /* Style for the cards, with a smooth transition */
+      .card {
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      
+      /* Hover effect */
+      .card:hover {
+          z-index: 10;
+          animation: highlight 1s infinite;
+      }
+
+      .quiz-card {
+        transition: transform 0.2s ease, background-color 0.2s ease;
+      }
+
+      .quiz-card:hover {
+        transform: translateY(-3px);
+      }
+    </style>
+</head>
+<body class="bg-black text-white p-4 md:p-8">
+
+    <!-- Netflix-style Header with responsive 'Navigate' text -->
+    <header class="flex items-center justify-between mb-8 md:mb-12">
+        <div class="flex items-center">
+            <p class="text-mc-yellow text-4xl md:text-6xl font-black tracking-widest leading-none">Navigate</p>
+        </div>
+        <!-- Simulating a profile icon -->
+        <div class="h-10 w-10 md:h-12 md:w-12 bg-gray-500 rounded-full cursor-pointer"></div>
+    </header>
+
+    <!-- Main Content Area with responsive grid -->
+    <main class="container mx-auto">
+        
+        <!-- The importance of 'Navigate' -->
+        <div class="p-6 rounded-lg bg-gray-900 mb-8">
+            <h3 class="text-mc-yellow text-2xl md:text-3xl font-black mb-4">The Versatility of 'Navigate'</h3>
+            <p class="text-lg mb-4">
+                The verb **"navigate"** is a powerful and versatile word in English. While its literal meaning refers to finding a way to a destination, its figurative use is even more common, especially in professional and social contexts.
+            </p>
+
+            <h4 class="text-mc-yellow text-xl font-bold mt-8 mb-2">Literal vs. Figurative Meanings</h4>
+            <p class="text-lg mb-2">
+                As a Portuguese speaker, you likely know the word in its literal sense: **"navegar"** a barco ou avião. But in English, it can also mean to manage or handle a complex situation, similar to **"lidar com"** or **"se virar em"**.
+            </p>
+
+            <!-- Animated box for key phrase -->
+            <div class="animated-box p-4 rounded-lg text-center my-4 border-2 border-bk-orange">
+                <p class="text-bk-orange text-2xl md:text-3xl font-black">Navigate <span class="text-white">(something)</span></p>
+            </div>
+            
+            <ul class="list-disc list-inside ml-4 text-lg">
+                <li><strong class="text-mc-yellow">Literal:</strong> To find a way through or over an area. <br>
+                    <span class="text-gray-300">"We used the GPS to **navigate** the winding mountain roads."</span></li>
+                <li><strong class="text-mc-yellow">Figurative:</strong> To deal with or manage a complex or difficult process. <br>
+                    <span class="text-gray-300">"It's hard to **navigate** the new company policies."</span></li>
+                <li><strong class="text-mc-yellow">Technology:</strong> To move around a website or application. <br>
+                    <span class="text-gray-300">"The website is easy to **navigate**."</span></li>
+            </ul>
+
+            <h4 class="text-mc-yellow text-xl font-bold mt-8 mb-2">Common Uses and Phrases</h4>
+            <p class="text-lg mb-2">
+                "Navigate" can be used in many common expressions that don't have a direct one-to-one translation in Portuguese.
+            </p>
+            <ul class="list-disc list-inside ml-4 text-lg">
+                <li><strong class="text-mc-yellow">"Navigate office politics"</strong><br>
+                    This is a very common expression. It means to deal with the social dynamics and power structures in a workplace.</li>
+                <li><strong class="text-mc-yellow">"Navigate the legal system"</strong><br>
+                    Means to go through all the steps and procedures of the law.</li>
+                <li><strong class="text-mc-yellow">"Navigate a difficult conversation"</strong><br>
+                    Refers to handling a sensitive or challenging discussion carefully.</li>
+            </ul>
+
+            <p class="text-lg mt-8">
+                Mastering the figurative use of **"navigate"** will greatly improve your fluency and make you sound more natural in professional and social settings. It's a key word for expressing your ability to handle life's complexities with skill.
+            </p>
+        </div>
+        
+        <!-- New section for real-world scenarios -->
+        <div class="p-6 rounded-lg bg-gray-900 mb-8">
+            <h2 class="text-mc-yellow text-2xl md:text-3xl font-black mb-4">Real-World Scenarios</h2>
+            <p class="text-gray-300 mb-6">
+                Here's how to use 'navigate' in real work situations.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- Scenario 1: Presentation -->
+                <div class="bg-gray-800 rounded-lg p-4">
+                    <p class="text-mc-yellow font-bold text-lg mb-2">Presentation</p>
+                    <p class="text-gray-300 text-sm italic">
+                        In a presentation, you might need to "navigate the Q&A session." This means skillfully managing the questions from the audience, ensuring you answer them effectively while staying on time and on topic.
+                    </p>
+                </div>
+                <!-- Scenario 2: Sales Pitch -->
+                <div class="bg-gray-800 rounded-lg p-4">
+                    <p class="text-mc-yellow font-bold text-lg mb-2">Sales Pitch</p>
+                    <p class="text-gray-300 text-sm italic">
+                        During a sales pitch, a salesperson has to "navigate client objections." This involves listening to the client's concerns and strategically addressing them to move the conversation toward a successful close.
+                    </p>
+                </div>
+                <!-- Scenario 3: Quality Issues -->
+                <div class="bg-gray-800 rounded-lg p-4">
+                    <p class="text-mc-yellow font-bold text-lg mb-2">Quality Issues</p>
+                    <p class="text-gray-300 text-sm italic">
+                        When a product has problems, a team has to "navigate the quality control process." This means working through the steps to identify the root cause of the issue, implement a fix, and ensure the product meets standards.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advanced Scenarios Section -->
+        <div class="p-6 rounded-lg bg-gray-900 mb-8">
+            <h2 class="text-mc-yellow text-2xl md:text-3xl font-black mb-4">Advanced Scenarios</h2>
+            <p class="text-gray-300 mb-6">
+                Here are more advanced examples of how to use 'navigate' in various professional fields.
+            </p>
+
+            <h3 class="text-mc-yellow text-xl font-bold mt-8 mb-2">Politics</h3>
+            <p class="text-gray-300 mb-4">
+                In politics, "navigate" is used to describe the strategic management of public opinion, legislative processes, and international relations.
+            </p>
+            <div class="pl-4 border-l-2 border-bk-orange">
+                <h4 class="text-mc-yellow text-lg font-bold mb-1">Navigating a Public Relations Crisis:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    A political leader must "navigate a public relations crisis" by carefully controlling the narrative, issuing public statements, and managing media interactions to mitigate damage and restore public trust.
+                </p>
+                <h4 class="text-mc-yellow text-lg font-bold mt-4 mb-1">Navigating the Legislative Process:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    To pass a bill, a representative must "navigate the legislative process," which involves building coalitions, negotiating with opponents, and understanding parliamentary procedures to move the legislation forward.
+                </p>
+                <h4 class="text-mc-yellow text-lg font-bold mt-4 mb-1">Navigating International Relations:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    A diplomat's role is to "navigate complex international relations," requiring them to understand cultural nuances, negotiate treaties, and maintain peaceful dialogues between countries.
+                </p>
+            </div>
+
+            <h3 class="text-mc-yellow text-xl font-bold mt-8 mb-2">Business</h3>
+            <p class="text-gray-300 mb-4">
+                In a business context, "navigate" often refers to steering a company through significant changes, risks, or complex projects.
+            </p>
+            <div class="pl-4 border-l-2 border-bk-orange">
+                <h4 class="text-mc-yellow text-lg font-bold mb-1">Navigating a Merger or Acquisition:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    Executives must "navigate a merger" by managing the integration of two corporate cultures, harmonizing IT systems, and communicating changes to employees to ensure a smooth transition.
+                </p>
+                <h4 class="text-mc-yellow text-lg font-bold mt-4 mb-1">Navigating a Supply Chain Disruption:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    A supply chain manager has to "navigate a global supply chain disruption," which means finding alternative suppliers, re-routing logistics, and managing inventory to minimize impact on production and customers.
+                </p>
+                <h4 class="text-mc-yellow text-lg font-bold mt-4 mb-1">Navigating a Product Launch:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    A product manager must "navigate a product launch," coordinating various teams like marketing, engineering, and sales to ensure the product is delivered on time, within budget, and successfully introduced to the market.
+                </p>
+            </div>
+
+            <h3 class="text-mc-yellow text-xl font-bold mt-8 mb-2">Sales</h3>
+            <p class="text-gray-300 mb-4">
+                In sales, "navigate" is key to describing the process of managing client relationships, competitive landscapes, and negotiations.
+            </p>
+            <div class="pl-4 border-l-2 border-bk-orange">
+                <h4 class="text-mc-yellow text-lg font-bold mb-1">Navigating a Competitive Market:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    A sales team must "navigate a competitive market," which involves understanding competitors' strengths and weaknesses, differentiating their product, and developing strategies to win new business.
+                </p>
+                <h4 class="text-mc-yellow text-lg font-bold mt-4 mb-1">Navigating a Complex Client Relationship:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    A sales professional needs to "navigate a complex client relationship" by building trust, addressing stakeholder concerns, and ensuring the client's needs are met throughout the sales cycle and beyond.
+                </p>
+                <h4 class="text-mc-yellow text-lg font-bold mt-4 mb-1">Navigating a Negotiation:</h4>
+                <p class="text-gray-300 text-sm italic">
+                    During a negotiation, a salesperson must "navigate a tough negotiation" by listening to the client's needs, presenting persuasive arguments, and finding a mutually beneficial solution that leads to a signed deal.
+                </p>
+            </div>
+        </div>
+
+        <!-- Practice Section -->
+        <div class="p-6 rounded-lg bg-gray-900 mb-8">
+            <h2 class="text-mc-yellow text-2xl md:text-3xl font-black mb-4">Practice your translation!</h2>
+            <p class="text-gray-300 mb-6">
+                Try to translate the Portuguese phrases to English. Type your answer and click "Check" to see if you got it right!
+            </p>
+            <div id="practice-questions">
+                <!-- Practice questions will be dynamically inserted here -->
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // Array of objects with situations, translations, and explanations
+        const situationsData = [
+            {
+                english: "I need to navigate a new office environment.",
+                portuguese: "Preciso me virar em um novo ambiente de trabalho.",
+                explanation: "Figurative: Means learning how to function and succeed in a new workplace."
+            },
+            {
+                english: "He can navigate the city without a GPS.",
+                portuguese: "Ele consegue se locomover pela cidade sem GPS.",
+                explanation: "Literal: Refers to finding his way through the streets and landmarks."
+            },
+            {
+                english: "She's good at navigating difficult conversations.",
+                portuguese: "Ela é boa em lidar com conversas difíceis.",
+                explanation: "Figurative: Means she skillfully manages sensitive or challenging discussions."
+            },
+            {
+                english: "The ship had to navigate a narrow channel.",
+                portuguese: "O navio teve que navegar em um canal estreito.",
+                explanation: "Literal: Refers to the physical act of steering a vessel through a confined space."
+            },
+            {
+                english: "It's tricky to navigate the university's bureaucracy.",
+                portuguese: "É complicado lidar com a burocracia da universidade.",
+                explanation: "Figurative: Refers to managing a complex system of rules and procedures."
+            },
+            {
+                english: "Can you navigate this new software for me?",
+                portuguese: "Você pode me mostrar como usar este novo software?",
+                explanation: "Figurative: Means asking for help to find your way around an application."
+            },
+            {
+                english: "He had to navigate a tough financial situation.",
+                portuguese: "Ele teve que lidar com uma situação financeira difícil.",
+                explanation: "Figurative: Refers to managing a crisis or a difficult period."
+            },
+            {
+                english: "The pilot must navigate the plane through the storm.",
+                portuguese: "O piloto precisa navegar o avião pela tempestade.",
+                explanation: "Literal: The physical act of flying a plane through bad weather."
+            },
+            {
+                english: "She's learning to navigate life as a new parent.",
+                portuguese: "Ela está aprendendo a lidar com a vida como nova mãe.",
+                explanation: "Figurative: Means adapting to the challenges of parenthood."
+            },
+            {
+                english: "The website is not easy to navigate.",
+                portuguese: "Não é fácil navegar no site.",
+                explanation: "Figurative/Technology: Refers to the user experience of a digital interface."
+            },
+            {
+                english: "We need to navigate the legal process carefully.",
+                portuguese: "Precisamos passar pelo processo legal com cuidado.",
+                explanation: "Figurative: Refers to going through all the steps of a legal procedure."
+            },
+            {
+                english: "They used a map to navigate the forest.",
+                portuguese: "Eles usaram um mapa para navegar pela floresta.",
+                explanation: "Literal: Finding a way through a natural environment."
+            },
+            {
+                english: "I can't navigate this document very well.",
+                portuguese: "Não consigo me orientar muito bem neste documento.",
+                explanation: "Figurative: Means having trouble finding specific information in a text."
+            },
+            {
+                english: "She navigated her career change with confidence.",
+                portuguese: "Ela fez a transição de carreira com confiança.",
+                explanation: "Figurative: Refers to successfully managing a significant life change."
+            },
+            {
+                english: "The team must navigate the project's tight timeline.",
+                portuguese: "A equipe precisa gerenciar o cronograma apertado do projeto.",
+                explanation: "Figurative: Means handling a project with limited time."
+            },
+            {
+                english: "He used a compass to navigate the desert.",
+                portuguese: "Ele usou uma bússola para se guiar no deserto.",
+                explanation: "Literal: Finding direction in a vast, open area."
+            },
+            {
+                english: "The customer service rep helped me navigate the return policy.",
+                portuguese: "O atendente me ajudou a entender a política de devolução.",
+                explanation: "Figurative: Means explaining a complex set of rules to someone."
+            },
+            {
+                english: "The new employee is learning to navigate the company culture.",
+                portuguese: "O novo funcionário está aprendendo a lidar com a cultura da empresa.",
+                explanation: "Figurative: Refers to adapting to the norms and values of a workplace."
+            },
+            {
+                english: "The dolphins navigated the coral reef with ease.",
+                portuguese: "Os golfinhos navegaram pelo recife de coral com facilidade.",
+                explanation: "Literal: The physical movement of animals through an environment."
+            },
+            {
+                english: "It takes skill to navigate this complex spreadsheet.",
+                portuguese: "É preciso habilidade para mexer nesta planilha complexa.",
+                explanation: "Figurative: Refers to finding your way around a data set or software."
+            },
+            {
+                english: "The car's GPS helps us navigate the traffic.",
+                portuguese: "O GPS do carro nos ajuda a lidar com o trânsito.",
+                explanation: "Figurative: Means finding the best route to avoid traffic jams."
+            },
+            {
+                english: "She helped me navigate the college application process.",
+                portuguese: "Ela me ajudou a passar pelo processo de inscrição para a faculdade.",
+                explanation: "Figurative: Refers to guiding someone through a set of steps."
+            },
+            {
+                english: "The explorer had to navigate a series of caves.",
+                portuguese: "O explorador teve que navegar por uma série de cavernas.",
+                explanation: "Literal: Finding a way through a series of connected spaces."
+            },
+            {
+                english: "You have to navigate the menu to find the settings.",
+                portuguese: "Você precisa navegar pelo menu para encontrar as configurações.",
+                explanation: "Figurative/Technology: Refers to moving through an app's menu."
+            },
+            {
+                english: "We need to navigate the financial market carefully.",
+                portuguese: "Precisamos lidar com o mercado financeiro com cuidado.",
+                explanation: "Figurative: Refers to making smart decisions in a complex economic system."
+            },
+            {
+                english: "He's trying to navigate his way out of debt.",
+                portuguese: "Ele está tentando sair das dívidas.",
+                explanation: "Figurative: Means finding a plan or strategy to get out of debt."
+            },
+            {
+                english: "The tour guide navigated the group through the museum.",
+                portuguese: "O guia conduziu o grupo pelo museu.",
+                explanation: "Literal: The act of guiding people through a physical space."
+            },
+            {
+                english: "They're learning to navigate the challenges of teamwork.",
+                portuguese: "Eles estão aprendendo a lidar com os desafios do trabalho em equipe.",
+                explanation: "Figurative: Refers to managing problems that arise in a team."
+            },
+            {
+                english: "I can't navigate this website; it's too confusing.",
+                portuguese: "Não consigo navegar neste site; é muito confuso.",
+                explanation: "Figurative/Technology: Expressing frustration with a poorly designed interface."
+            },
+            {
+                english: "You must navigate the obstacle course to win.",
+                portuguese: "Você deve passar pelo circuito de obstáculos para vencer.",
+                explanation: "Literal: The physical act of moving through a course with obstacles."
+            }
+        ];
+
+        
+        const practiceContainer = document.getElementById('practice-questions');
+        const practiceData = [
+            { portuguese: "Ele consegue se locomover pela cidade sem GPS.", english: "He can navigate the city without a GPS." },
+            { portuguese: "É complicado lidar com a burocracia da universidade.", english: "It's tricky to navigate the university's bureaucracy." },
+            { portuguese: "Ela é boa em lidar com conversas difíceis.", english: "She's good at navigating difficult conversations." },
+            { portuguese: "Não consigo navegar no site.", english: "The website is not easy to navigate." },
+            { portuguese: "Precisamos passar pelo processo legal com cuidado.", english: "We need to navigate the legal process carefully." },
+            { portuguese: "Ela fez a transição de carreira com confiança.", english: "She navigated her career change with confidence." },
+            { portuguese: "É preciso habilidade para mexer nesta planilha complexa.", english: "It takes skill to navigate this complex spreadsheet." },
+            { portuguese: "O atendente me ajudou a entender a política de devolução.", english: "The customer service rep helped me navigate the return policy." },
+            { portuguese: "Ele está tentando sair das dívidas.", english: "He's trying to navigate his way out of debt." },
+            { portuguese: "Você deve passar pelo circuito de obstáculos para vencer.", english: "You must navigate the obstacle course to win." }
+        ];
+
+        // Creates the new practice questions
+        practiceData.forEach((item, index) => {
+            const questionDiv = document.createElement('div');
+            questionDiv.className = 'bg-gray-800 rounded-lg p-4 mb-4';
+
+            const questionText = document.createElement('p');
+            questionText.className = 'text-gray-300 font-medium mb-2';
+            questionText.textContent = `${index + 1}. ${item.portuguese}`;
+
+            const inputContainer = document.createElement('div');
+            inputContainer.className = 'flex flex-col md:flex-row gap-2';
+
+            const answerInput = document.createElement('input');
+            answerInput.type = 'text';
+            answerInput.className = 'flex-grow p-2 rounded-lg bg-gray-900 text-white border border-gray-700 focus:outline-none focus:border-bk-orange';
+            answerInput.placeholder = 'Type your English translation here...';
+
+            const checkButton = document.createElement('button');
+            checkButton.className = 'bg-mc-red text-white py-2 px-4 rounded-lg font-bold hover:bg-red-700 transition-colors';
+            checkButton.textContent = 'Check';
+
+            const feedbackDiv = document.createElement('div');
+            feedbackDiv.className = 'mt-2 text-sm font-semibold';
+
+            checkButton.onclick = () => checkAnswer(answerInput.value, item.english, feedbackDiv);
+
+            inputContainer.appendChild(answerInput);
+            inputContainer.appendChild(checkButton);
+
+            questionDiv.appendChild(questionText);
+            questionDiv.appendChild(inputContainer);
+            questionDiv.appendChild(feedbackDiv);
+
+            practiceContainer.appendChild(questionDiv);
+        });
+
+        function checkAnswer(userAnswer, correctAnswer, feedbackElement) {
+            // Normalize and clean the answers for comparison
+            const normalizedUserAnswer = userAnswer.toLowerCase().trim().replace(/['".,?!]/g, "");
+            const normalizedCorrectAnswer = correctAnswer.toLowerCase().trim().replace(/['".,?!]/g, "");
+
+            if (normalizedUserAnswer === normalizedCorrectAnswer) {
+                feedbackElement.innerHTML = `<span class="text-green-400">✅ Correct!</span>`;
+            } else {
+                feedbackElement.innerHTML = `<span class="text-red-400">❌ Incorrect. The correct answer is: </span> <span class="text-white font-normal">'${correctAnswer}'</span>`;
+            }
+        }
+
+        // Initialize the page on window load
+        window.onload = function() {
+            // The practice questions are generated directly, no need for an initial function call here.
+        }
+
+    </script>
+</body>
+</html>
